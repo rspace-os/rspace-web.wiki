@@ -10,6 +10,6 @@
 
 ™️ [Trademark policy](https://github.com/rspace-os/.github/blob/main/TRADEMARKS.md)
 
-🎙️ [Events](url)
+🎙️ [Events](https://github.com/rspace-os/rspace-web/wiki/Events)
 
-✉️ [Contact](url)
+✉️ [Contact](https://github.com/rspace-os/rspace-web/wiki/Contact)
