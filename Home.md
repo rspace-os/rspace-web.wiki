@@ -27,6 +27,6 @@ You can find out more about RSpace and Research Space, the organization behind R
 - Information on how to run RSpace via docker can be found in the [rspace-docker repository](https://github.com/rspace-os/rspace-docker)
 
 # Contact
-If you have any other question or thoughts around the open-source project that is not covered in the wiki, you can reach out via opensource[@]researchspace.com.
+Ways of connecting and communicating with the RSpace open source project can be found [here](https://github.com/rspace-os/rspace-web/wiki/Contact)  
 
 For inquiries about Research Space's enterprise solutions, please visit [here](https://www.researchspace.com/pricing)
