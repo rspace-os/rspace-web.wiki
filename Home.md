@@ -18,15 +18,16 @@ You can find out more about RSpace and Research Space, the organization behind R
 # About the RSpace open-source project
 🗺️ You are currently on the RSpace project Wiki
 
-- The RSpace open-source project is maintained by [Research Space](https://www.researchspace.com).
+## Getting Started
 - Please make sure you've read and understood our [code of conduct](CODE_OF_CONDUCT.md) for maintaining an inclusive and productive community.
 - The main repository to get started with RSpace is the [rspace-web repository](https://github.com/rspace-os/rspace-web)
 - A good starting point to learn about RSpace, its features, and integrations with third party services is the [documentation](https://documentation.researchspace.com/).
 - Please read our [contributor information](CONTRIBUTING.md) for a general overview on how to contribute to this project.
 - Developer documentation can be found [here](https://github.com/rspace-os/rspace-web/DevDocs/DeveloperNotes/GettingStarted/GettingStarted.md).
+
+## Running RSpace via Docker
 - Information on how to run RSpace via docker can be found in the [rspace-docker repository](https://github.com/rspace-os/rspace-docker).
 
 # Contact
-Ways of connecting and communicating with the RSpace open source project can be found [here](https://github.com/rspace-os/rspace-web/wiki/Contact).
-
-For inquiries about Research Space's enterprise solutions, please visit [here](https://www.researchspace.com/pricing).
+- Various ways of connecting and communicating with the RSpace open source project can be found [here](https://github.com/rspace-os/rspace-web/wiki/Contact).
+- For inquiries about Research Space's enterprise solutions, please visit [here](https://www.researchspace.com/pricing).
