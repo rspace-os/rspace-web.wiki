@@ -3,6 +3,8 @@
 
 👷 [Contributor Instructions](https://github.com/rspace-os/.github/blob/main/CONTRIBUTING.md)
 
+🧭 [(soon) RSpace development roadmap](https://github.com/rspace-os/rspace-web/wiki/🚧-soon:-RSpace-development-roadmap)
+
 📓 [RSpace documentation](https://documentation.researchspace.com)
 
 📍 [Main repository](https://github.com/rspace-os/rspace-web)
