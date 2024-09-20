@@ -9,3 +9,5 @@
 - Anything not covered above? ➡ feel free to reach out via opensource[@]researchspace.com
 
 🚧 We'll continue to add further ways to get involved and connect with the core team at Research Space and the community around the RSpace open source project on this page. 
+
+⚠️ We are currently limiting interactions with our repositories due to a recent spam bot attack. So if you want to contribute and are unable to create or comment on an issue, please reach out to us.
