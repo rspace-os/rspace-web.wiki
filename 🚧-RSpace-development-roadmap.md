@@ -11,4 +11,4 @@ The topics/projects are grouped by
 
 Larger, longer-term projects with potentially multiple sub-projects are indicated by a 🌳 in the title, whereas shorter term projects are indicated by a 🌿 in the title.
 
-For a sneak preview, please check out the roadmap [here](https://github.com/orgs/rspace-os/projects/4/views/2).
+For a sneak preview, please check out the roadmap [here](https://github.com/orgs/rspace-os/projects/4?pane=info).
