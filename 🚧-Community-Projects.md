@@ -1,6 +1,4 @@
-🚧 under construction
-
-Here we will collect community projects around RSpace, the RSpace API, etc. If you work on or come across a project involving RSpace, please let us know, so that we can get in touch with the project maintainers and add their project to this page. 
+Here we will collect community projects around RSpace, the RSpace API, etc. If you work on or come across a project involving RSpace, please let us know, so that we can get in touch with you or the project maintainers and add your/their project to this page. 
 
 ### RSpacer 
 RSpacer is a wrapper for the RSpace API, so that you can access RSpace directly from R:
