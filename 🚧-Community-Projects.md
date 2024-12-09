@@ -11,3 +11,13 @@ DDSRepGen is a JavaScript program developed by the Information Management Team a
 🔗 https://gitlab.services.universiteitleiden.nl/lenocil1/dds-report
 
 ⚠️ Note, the link is currently only accessible from within the Leiden University network.
+
+### Datamatrix code reader Firefox extension 
+This Firefox extension is developed at the Leibniz Institute for Neuroscience. It reads datamatrix code from a camera and creates a sample in an inventory system to link it into an ELN.
+
+🔗 https://github.com/SaibotMagd/dmtxSampleCreator
+
+### RDM System Connector
+This tool is developed at the Leibniz Institute for Neuroscience in Magdeburg and is designed to synchronize the entries in a four-tool system, which includes a - project registration system (eGroupware), - an electronic lab book (RSpace), - an image database (OMERO), - a long-term net storage system (LINstore).
+
+🔗 https://github.com/SaibotMagd/RDM_system_connector
