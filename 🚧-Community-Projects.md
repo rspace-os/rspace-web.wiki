@@ -21,3 +21,8 @@ This Firefox extension is developed at the Leibniz Institute for Neuroscience. I
 This tool is developed at the Leibniz Institute for Neuroscience in Magdeburg and is designed to synchronize the entries in a four-tool system, which includes a - project registration system (eGroupware), - an electronic lab book (RSpace), - an image database (OMERO), - a long-term net storage system (LINstore).
 
 🔗 https://github.com/SaibotMagd/RDM_system_connector
+
+
+### Langchain AI connector
+Connect RSpace to Langchain AI for summarising and chatting with your RSpace content
+🔗 https://github.com/langchain-ai/langchain/blob/master/libs/community/langchain_community/document_loaders/rspace.py
