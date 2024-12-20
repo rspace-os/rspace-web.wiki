@@ -24,5 +24,6 @@ This tool is developed at the Leibniz Institute for Neuroscience in Magdeburg an
 
 
 ### Langchain AI connector
-Connect RSpace to Langchain AI for summarising and chatting with your RSpace content
+Connect RSpace to Langchain AI for summarising and chatting with your RSpace content.
+
 🔗 https://github.com/langchain-ai/langchain/blob/master/libs/community/langchain_community/document_loaders/rspace.py
