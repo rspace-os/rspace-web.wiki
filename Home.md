@@ -20,7 +20,7 @@ You can find out more about RSpace and Research Space, the organization behind R
 
 ## Getting Started
 - Please make sure you've read and understood our [code of conduct](https://github.com/rspace-os/.github/blob/main/CODE_OF_CONDUCT.md) for maintaining an inclusive and productive community.
-- The main repository to get started with RSpace is the [rspace-web repository](https://github.com/rspace-os/rspace-web)
+- For developers, the main repository to get started with RSpace is the [rspace-web repository](https://github.com/rspace-os/rspace-web)
 - A good starting point to learn about RSpace, its features, and integrations with third party services is the [documentation](https://documentation.researchspace.com/).
 - Please read our [contributor information](https://github.com/rspace-os/.github/blob/9548bf3a4513c24f312a18d6bbb9913e80a79e77/CONTRIBUTING.md) for a general overview on how to contribute to this project.
 - Developer documentation can be found [here](https://github.com/rspace-os/rspace-web/DevDocs/DeveloperNotes/GettingStarted/GettingStarted.md).
