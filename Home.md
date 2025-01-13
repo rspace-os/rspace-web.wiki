@@ -1,15 +1,13 @@
-**🚧 Construction ahead!**
-
-
-Thank you for your interest in the RSpace open-source project! We're excited to have you here!
-[Releasing RSpace as an open-source project in June 2024](http://www.researchspace.com/blog/research-space-embraces-open-source-to-empower-fair-data-workflows) has been huge step for us at Research Space and we likely won't have everything as polished as we'd like it to be in the beginning. Please bear with us as we're taking one step at a time to build an inclusive and efficient contributor experience. If you have any questions, concerns, or ideas how we can improve, don't hesitate to reach out to us 🙏.
-
 #  👋 Welcome to RSpace
 <picture>
  <img alt="Map of how the RSpace platform creates an ecosystem of digital tools to support workflows for preparing, conducting and reporting on research." src="https://github.com/rspace-os/rspace-marketing-resources/blob/217a4cbd3d50a1e7cc82020b3a8e69915d7b13df/main_graphic.png" width = 400 align = right>
 </picture>
 RSpace is a collaborative research data management platform that interoperates with many tools, services and digital infrastructure researchers and their research organizations already use. It is designed to enable frictionless workflows for the creation and management of FAIR (Findable Accessible Interoperable Reusable) data across the entire research cycle when researchers plan their research, record experimental data, keep track of physical samples, report on their work and share it with their communities.
 <br><br>
+
+**🚧 Construction ahead!**
+Thank you for your interest in the RSpace open-source project! We're excited to have you here!
+[Releasing RSpace as an open-source project in June 2024](http://www.researchspace.com/blog/research-space-embraces-open-source-to-empower-fair-data-workflows) has been huge step for us at Research Space and we likely won't have everything as polished as we'd like it to be in the beginning. Please bear with us as we're taking one step at a time to build an inclusive and efficient contributor experience. If you have any questions, concerns, or ideas how we can improve, don't hesitate to reach out to us 🙏.
 
 You can find out more about RSpace and Research Space, the organization behind RSpace and the maintainer of the RSpace open-source project on [www.researchspace.com](https://www.researchspace.com). News about this project will be regularly published on our
 🗞️[mailing list](https://mailchi.mp/bbfd16a57e72/rspace-open-source).
