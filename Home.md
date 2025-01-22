@@ -5,10 +5,6 @@
 RSpace is a collaborative research data management platform that interoperates with many tools, services and digital infrastructure researchers and their research organizations already use. It is designed to enable frictionless workflows for the creation and management of FAIR (Findable Accessible Interoperable Reusable) data across the entire research cycle when researchers plan their research, record experimental data, keep track of physical samples, report on their work and share it with their communities.
 <br><br>
 
-**🚧 Construction ahead!**
-Thank you for your interest in the RSpace open-source project! We're excited to have you here!
-[Releasing RSpace as an open-source project in June 2024](http://www.researchspace.com/blog/research-space-embraces-open-source-to-empower-fair-data-workflows) has been huge step for us at Research Space and we likely won't have everything as polished as we'd like it to be in the beginning. Please bear with us as we're taking one step at a time to build an inclusive and efficient contributor experience. If you have any questions, concerns, or ideas how we can improve, don't hesitate to reach out to us 🙏.
-
 You can find out more about RSpace and Research Space, the organization behind RSpace and the maintainer of the RSpace open-source project on [www.researchspace.com](https://www.researchspace.com). News about this project will be regularly published on our
 🗞️[mailing list](https://mailchi.mp/bbfd16a57e72/rspace-open-source).
 <br clear="right"/>
@@ -30,3 +26,11 @@ You can find out more about RSpace and Research Space, the organization behind R
 # Contact
 - Various ways of connecting and communicating with the RSpace open source project can be found [here](https://github.com/rspace-os/rspace-web/wiki/Contact)
 - For inquiries about Research Space's enterprise solutions, please visit [here](https://www.researchspace.com/pricing)
+
+<BR>
+
+--
+
+**🚧 Construction ahead!**
+Thank you for your interest in the RSpace open-source project! We're excited to have you here!
+[Releasing RSpace as an open-source project in June 2024](http://www.researchspace.com/blog/research-space-embraces-open-source-to-empower-fair-data-workflows) has been huge step for us at Research Space and we likely won't have everything as polished as we'd like it to be in the beginning. Please bear with us as we're taking one step at a time to build an inclusive and efficient contributor experience. If you have any questions, concerns, or ideas how we can improve, don't hesitate to reach out to us 🙏.
