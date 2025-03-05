@@ -15,4 +15,6 @@
 
 🎙️ [Community Events](https://github.com/rspace-os/rspace-web/wiki/Community-Events)
 
+✨ [Community Projects](https://github.com/rspace-os/rspace-web/wiki/Community-Projects)
+
 ✉️ [Contact](https://github.com/rspace-os/rspace-web/wiki/Contact)
