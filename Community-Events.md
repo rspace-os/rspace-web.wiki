@@ -4,4 +4,4 @@ On this page we will document any project-related community events. Additionally
 - Next Open-Source Office hours - **May 7th, 11:30 CET*** Register [here](https://events.teams.microsoft.com/event/254b5a73-c0a4-40f2-8a68-3ee33cad065a@b01eeac5-a192-4621-90cb-b956e9ac5e26)
 
 ### Past events
-- Inaugural Community Office Hours - March 5th, 11:30 am CET ([Slides](https://github.com/rspace-os/community/blob/main/office-hours/2025-03-05%20RSpace%20open%20source%20office%20hours%20%231.pptx) | (soon) Meeting notes are currently being written up)
+- Inaugural Community Office Hours - March 5th, 11:30 am CET ([Slides](https://github.com/rspace-os/community/blob/main/office-hours/2025-03-05%20RSpace%20open%20source%20office%20hours%20%231.pptx) | [Meeting notes](https://github.com/rspace-os/community/blob/93deca563fde18404eb0df2fe0ec8724db751bba/office-hours/RSpace%20open-source%20office%20hours%202025-03-05.pdf))
