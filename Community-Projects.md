@@ -22,6 +22,10 @@ This tool is developed at the Leibniz Institute for Neurobiology in Magdeburg an
 
 🔗 https://github.com/SaibotMagd/RDM_system_connector
 
+### RSpace MCP server
+A proof of concept MCP server with some tools to incorporate into common AI tools like Claude, GitHub Copilot, ..
+
+🔗 https://github.com/richarda23/rspace-mcp
 
 ### Langchain AI connector
 Connect RSpace to Langchain AI for summarising and chatting with your RSpace content.
