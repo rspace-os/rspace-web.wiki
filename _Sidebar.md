@@ -5,6 +5,8 @@
 
 🧭 [RSpace development roadmap](https://github.com/rspace-os/rspace-web/wiki/🚧-RSpace-development-roadmap)
 
+🔬 [UX research](https://github.com/rspace-os/rspace-web/wiki/UX-research)
+
 📓 [RSpace documentation](https://documentation.researchspace.com)
 
 📍 [Main repository](https://github.com/rspace-os/rspace-web)
