@@ -17,7 +17,7 @@ You can find out more about RSpace and Research Space, the organization behind R
 - For developers, the main repository to get started with RSpace is the [rspace-web repository](https://github.com/rspace-os/rspace-web)
 - A good starting point to learn about RSpace, its features, and integrations with third party services is the [documentation](https://documentation.researchspace.com/)
 - Please read our [contributor information](https://github.com/rspace-os/.github/blob/main/CONTRIBUTING.md) for a general overview on how to contribute to this project
-- Developer documentation can be found [here](https://github.com/rspace-os/rspace-web/DevDocs/DeveloperNotes/GettingStarted/GettingStarted.md)
+- Developer documentation can be found [here](https://github.com/rspace-os/rspace-web/blob/main/DevDocs/DeveloperNotes/GettingStarted/GettingStarted.md)
 - Join the next [office hours](https://github.com/rspace-os/rspace-web/wiki/Community-Events)
 
 ## Running RSpace via Docker
