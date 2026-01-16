@@ -27,6 +27,11 @@ A proof of concept MCP server with some tools to incorporate into common AI tool
 
 🔗 https://github.com/rspace-os/rspace-mcp
 
+### Chrome extension for RSpace
+A prototype web clipper to save web content to RSpace for Chrome and Chromium-based browsers
+
+🔗 https://github.com/tilorspace/rspace-web-clipper
+
 ### Langchain AI connector
 Connect RSpace to Langchain AI for summarising and chatting with your RSpace content.
 
