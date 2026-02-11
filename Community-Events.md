@@ -2,6 +2,7 @@ On this page we will document any project-related community events. Additionally
 
 ### Upcoming events
 - 👋 First 2026 Office hour - **Feb 11th 2026, 15:00 CET** Register [here](https://events.teams.microsoft.com/event/f512dd34-1c92-447b-9ced-fc44a9b0eca3@b01eeac5-a192-4621-90cb-b956e9ac5e26)
+- Open-Source Office hour #7 - **Apr 15th 2026, 15:00 CET** Register [here](https://events.teams.microsoft.com/event/f66998c6-470d-4179-a42c-30881a498451@b01eeac5-a192-4621-90cb-b956e9ac5e26)
 
 ### Past events
 - Open-Source Office hour #5 - Nov 12th 2025, 15:00 CET ([Slides](https://github.com/rspace-os/community/blob/main/office-hours/2025-11-12%20RSpace%20open%20source%20office%20hours%20%235.pdf) | [Meeting notes](https://docs.google.com/document/d/1GROK-tpHI69UtF1ibV5AppvDtTVk0dFhlT23dNJ42cQ/edit?usp=sharing))
