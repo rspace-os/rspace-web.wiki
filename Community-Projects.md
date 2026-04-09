@@ -1,6 +1,11 @@
-Here we will collect community projects around RSpace, the RSpace API, etc. If you work on or come across a project involving RSpace, please let us know, so that we can get in touch with you or the project maintainers and add your/their project to this page. 
+> [!WARNING]
+> **This wiki page has moved.** Community project listings are now maintained in the **[Community Playbook → Community Projects](https://github.com/rspace-os/community/blob/main/community-projects/community-projects.md)**. This page is no longer updated — to add your project, open a PR there.
 
-### RSpacer 
+---
+
+Here we will collect community projects around RSpace, the RSpace API, etc. If you work on or come across a project involving RSpace, please let us know, so that we can get in touch with you or the project maintainers and add your/their project to this page.
+
+### RSpacer
 RSpacer is a wrapper for the RSpace API, so that you can access RSpace directly from R:
 
 🔗 https://github.com/burgerga/rspacer
@@ -12,7 +17,7 @@ DDSRepGen is a JavaScript program developed by the Information Management Team a
 
 ⚠️ Note, the link is currently only accessible from within the Leiden University network.
 
-### Datamatrix code reader Firefox extension 
+### Datamatrix code reader Firefox extension
 This Firefox extension is developed at the Leibniz Institute for Neurobiology. It reads datamatrix code from a camera and creates a sample in an inventory system to link it into an ELN.
 
 🔗 https://github.com/SaibotMagd/dmtxSampleCreator

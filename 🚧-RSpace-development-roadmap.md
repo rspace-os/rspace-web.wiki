@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This wiki page has moved.** Roadmap information is now maintained in the **[Community Playbook → Roadmap](https://github.com/rspace-os/community/blob/main/the%20rspace%20project/Guide/roadmap.md)**. This page is no longer updated.
+
+---
+
 🚧 we're working on building and keeping an up to date RSpace development roadmap using GitHub projects, so that you can see where we are headed and discover opportunities to contribute.
 
 💡The roadmap illustrates what projects and topics the Research Space team and the open-source community are working on now and plan to work on soon. This view may not be exhaustive in detail and in terms of projects, but aims to provide context and guidance for contributors and folks interested in RSpace's development.

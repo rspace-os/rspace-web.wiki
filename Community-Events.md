@@ -1,4 +1,9 @@
-On this page we will document any project-related community events. Additionally, these will also be announced via the [mailing list](https://mailchi.mp/bbfd16a57e72/rspace-open-source) as well as included on the [events page](https://www.researchspace.com/community#events) on www.researchspace.com. 
+> [!WARNING]
+> **This wiki page has moved.** The community calendar is now maintained in the **[Community Playbook → Calendar](https://github.com/rspace-os/community/blob/main/the%20rspace%20project/Guide/calendar.md)**. This page is no longer updated.
+
+---
+
+On this page we will document any project-related community events. Additionally, these will also be announced via the [mailing list](https://mailchi.mp/bbfd16a57e72/rspace-open-source) as well as included on the [events page](https://www.researchspace.com/community#events) on www.researchspace.com.
 
 ### Upcoming events
 - Open-Source Office hour #7 - **Apr 15th 2026, 15:00 CET** Register [here](https://events.teams.microsoft.com/event/f66998c6-470d-4179-a42c-30881a498451@b01eeac5-a192-4621-90cb-b956e9ac5e26)

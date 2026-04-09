@@ -1,1 +1,1 @@
-www.researchspace.com | [github.com/rspace-os](github.com/rspace-os) | [documentation](https://documentation.researchspace.com)
+📖 [Community Playbook](https://github.com/rspace-os/community) — this wiki is being retired | [researchspace.com](https://www.researchspace.com) | [github.com/rspace-os](https://github.com/rspace-os) | [documentation](https://documentation.researchspace.com)

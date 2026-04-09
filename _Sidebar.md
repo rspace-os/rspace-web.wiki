@@ -1,7 +1,14 @@
+📖 **[Community Playbook](https://github.com/rspace-os/community)** ← new home
+
+---
+
+⚠️ *This wiki is being retired*
+
+---
 
 🛫 [Home](https://github.com/rspace-os/rspace-web/wiki)
 
-👷 [Contributor Instructions](https://github.com/rspace-os/.github/blob/main/CONTRIBUTING.md)
+👷 [Contributor Instructions](https://github.com/rspace-os/community/blob/main/the%20rspace%20project/Guide/contributing/README.md)
 
 🧭 [RSpace development roadmap](https://github.com/rspace-os/rspace-web/wiki/🚧-RSpace-development-roadmap)
 

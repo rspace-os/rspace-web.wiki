@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This wiki page has moved.** UX research is now maintained in the **[Community Repository → UX Research](https://github.com/rspace-os/community/blob/main/ux-research/ux-research.md)**. This page is no longer updated.
+
+---
+
 # Ongoing UX Research Projects
 
 ## Overview
@@ -10,7 +15,7 @@ We welcome contributions from UX researchers, designers, RSpace users, and resea
 
 1. Review the project descriptions below
 2. Select the project(s) that align with your interests and expertise
-3. Follow the instructions of the given project to sign up directly for a specific research activity or reach out to opensource[@]researchspace.com if you want to support the project. 
+3. Follow the instructions of the given project to sign up directly for a specific research activity or reach out to opensource[@]researchspace.com if you want to support the project.
 
 ## Current Research Tracks
 
@@ -47,7 +52,7 @@ We welcome contributions from UX researchers, designers, RSpace users, and resea
 
 ## Proposing New Research Tracks
 
-Have an idea for a UX research project that would benefit RSpace? We welcome community-initiated research proposals! Please submit your ideas by emailing opensource[@]researchspace.com. 
+Have an idea for a UX research project that would benefit RSpace? We welcome community-initiated research proposals! Please submit your ideas by emailing opensource[@]researchspace.com.
 
 Your proposal should include:
 - Research objective
