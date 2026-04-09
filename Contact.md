@@ -1,5 +1,5 @@
 > [!WARNING]
-> **This wiki page has moved.** Contact information is now maintained in the **[Community Playbook → Contact](https://github.com/rspace-os/community/blob/main/the%20rspace%20project/Guide/contact.md)**. This page is no longer updated.
+> **This wiki page has moved.** Contact information is now maintained in the **[The Guide to the RSpace Project → Contact](https://github.com/rspace-os/community/blob/main/the%20rspace%20project/Guide/contact.md)**. This page is no longer updated.
 
 ---
 

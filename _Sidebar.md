@@ -1,4 +1,4 @@
-📖 **[Community Playbook](https://github.com/rspace-os/community)** ← new home
+📖 **[The Guide to the RSpace Project](https://github.com/rspace-os/community)** ← new home
 
 ---
 

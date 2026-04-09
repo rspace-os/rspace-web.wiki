@@ -1,5 +1,5 @@
 > [!WARNING]
-> **This wiki is being retired.** Community documentation has moved to the **[RSpace Community Playbook](https://github.com/rspace-os/community)**. This page is no longer maintained.
+> **This wiki is being retired.** Community documentation has moved to the **[The Guide to the RSpace Project](https://github.com/rspace-os/community/the%20rspace%20project/README.md)**. This page is no longer maintained.
 
 ---
 
@@ -15,7 +15,7 @@ You can find out more about RSpace and Research Space, the organization behind R
 <br clear="right"/>
 
 # About the RSpace open-source project
-🗺️ You are currently on the RSpace project Wiki — **[visit the Community Playbook](https://github.com/rspace-os/community) for up-to-date information.**
+🗺️ You are currently on the RSpace project Wiki — **[visit The Guide to the RSpace Project](https://github.com/rspace-os/community) for up-to-date information.**
 
 ## Getting Started
 - Please make sure you've read and understood our [code of conduct](https://github.com/rspace-os/.github/blob/main/CODE_OF_CONDUCT.md) for maintaining an inclusive and productive community

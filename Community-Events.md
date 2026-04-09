@@ -1,5 +1,5 @@
 > [!WARNING]
-> **This wiki page has moved.** The community calendar is now maintained in the **[Community Playbook → Calendar](https://github.com/rspace-os/community/blob/main/the%20rspace%20project/Guide/calendar.md)**. This page is no longer updated.
+> **This wiki page has moved.** The community calendar is now maintained in the **[The Guide to the RSpace Project → Calendar](https://github.com/rspace-os/community/blob/main/the%20rspace%20project/Guide/calendar.md)**. This page is no longer updated.
 
 ---
 
