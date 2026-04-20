@@ -1,5 +1,5 @@
 > [!WARNING]
-> **This wiki page has moved.** Community project listings are now maintained in the **[The Guide to the RSpace Project → Community Projects](https://github.com/rspace-os/community/blob/main/community-projects/community-projects.md)**. This page is no longer updated — to add your project, open a PR there.
+> **This wiki page has moved.** Community project listings are now maintained in the **[Community repository → Community Projects](https://github.com/rspace-os/community/blob/main/community-projects/community-projects.md)**. This page is no longer updated — to add your project, open a PR there.
 
 ---
 

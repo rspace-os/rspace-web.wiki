@@ -1,5 +1,5 @@
 > [!WARNING]
-> **This wiki is being retired.** Community documentation has moved to the **[The Guide to the RSpace Project](https://github.com/rspace-os/community/the%20rspace%20project/README.md)**. This page is no longer maintained.
+> **This wiki is being retired.** Community documentation has moved to the **[The Guide to the RSpace Project](https://github.com/rspace-os/community)**. This page is no longer maintained.
 
 ---
 
